@@ -1,8 +1,4 @@
-# PythonLessons
-
 **Introduction to Programming with Python**
-
-
 
 Click on the links below to see the videos on YouTube and the python scripts which you can download.  Additional challenges and necessary files can be found in the Description column.
 
